@@ -1,0 +1,9 @@
+404-miner-runtime @ https://github.com/404-Repo/404-gen-subnet/archive/5790498fd26216de6977aeb563fac57eb555146e.tar.gz#subdirectory=miner-runtime
+404-renderer-client @ https://github.com/404-Repo/404-gen-subnet/releases/download/witness-client-v0.2.19/404_renderer_client-0.1.5-py3-none-any.whl#sha256=a891cfeeeb480ca38ec521fb95907be72cb068639faf956bec61c7c5b2b405eb
+404-witness-client @ https://github.com/404-Repo/404-gen-subnet/releases/download/witness-client-v0.3.0/404_witness_client-0.3.0-py3-none-manylinux_2_34_x86_64.whl#sha256=db2af079077ef7d041b5eba47dbce2e3e824a155628cea8760a7a3dbb641e3b4 ; sys_platform == "linux" and platform_machine == "x86_64"
+404-witness-client @ https://github.com/404-Repo/404-gen-subnet/releases/download/witness-client-v0.3.0/404_witness_client-0.3.0-py3-none-macosx_13_0_arm64.whl#sha256=240b623c5ee891776fcedc1b28c0d109839e5204faf4c568af6a1a7caf31d395 ; sys_platform == "darwin" and platform_machine == "arm64"
+httpx==0.28.1
+openai==3.29.0
+pydantic==2.14.1
+numpy==2.5.4
+pillow==13.0.0
